@@ -1,0 +1,2 @@
+Una aplicación necesita calificar la interacción entre sus usuarios. Esta crea un usuario de rol Cliente en Spor y de esta manera puede acceder a nuestra api que le va a permitir tener usuarios y calificarlos. Asimismo un Usuario puede crearse una cuenta usuario y linkear la información de las distintas apps que conoce que usan Spor.
+De esta manera se centralizan todas las calificaciones en un solo lugar.
