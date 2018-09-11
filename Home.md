@@ -14,3 +14,7 @@ Además permitir a los usuarios obtener métricas sobre su paso por las distinta
 #### Público/Clientes:
 
 >Spor está pensado para los futuros desarrollos que quieran o necesiten un sistema de calificación de usuarios. Además para los usuarios de estos sistemas que quieran tener toda la información de sus resultados como clientes o vendedores en un solo lugar o por otro lado, acceder a la calificación en otras aplicaciones de un usuario con el que van a iniciar una operación comercial.
+
+#### Competencia:
+
+>Por lo menos en una primera búsqueda no encontramos productos similares.
