@@ -10,3 +10,5 @@ Además tiene que poder crear usuarios, puntuaciones pendientes para esos usuari
 * Un usuario tiene que poder ver su puntuación promedio desde la aplicación cliente.
 * Un Cliente tiene que poder acceder a la puntuación promedio de un usuario.
 * Un Cliente tiene que poder crear una nueva puntuación pendiente para un usuario.
+* Un Cliente tiene que poder mostrar todas las puntuaciones pendientes de un usuarios.
+* Un Cliente tiene que elegir
