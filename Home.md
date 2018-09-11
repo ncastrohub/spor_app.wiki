@@ -1,1 +1,1 @@
-Welcome to the spor_app wiki!
+Bienvenidos a la wiki de spor
