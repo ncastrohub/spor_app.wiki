@@ -16,13 +16,13 @@
 
  <img src="https://cdn-images-1.medium.com/max/501/1*vGoxefPo4asUVmNL1VpEig.png" alt="drawing" width="200"/>
 
-<img src="https://www.docker.com/sites/default/files/social/docker_twitter_share_new.png?4362984378" alt="drawing" width="200"/>
+<img src="https://zdnet2.cbsistatic.com/hub/i/r/2016/12/14/411ea5c5-dae7-4756-8cd3-d506a0675333/resize/770xauto/b90dbe53b50ee955f5b322262444bcea/docker-whale-1.jpg" alt="drawing" width="200"/>
 
-<img src="https://camo.githubusercontent.com/30c7758f9ac63488d3c2814ed2dcd9dbb7e967f3/68747470733a2f2f63646e2e776f726c64766563746f726c6f676f2e636f6d2f6c6f676f732f6865726f6b752d312e737667" alt="drawing" width="200"/>
+<img src="https://camo.githubusercontent.com/30c7758f9ac63488d3c2814ed2dcd9dbb7e967f3/68747470733a2f2f63646e2e776f726c64766563746f726c6f676f2e636f6d2f6c6f676f732f6865726f6b752d312e737667" alt="drawing" width="500"/>
 
 ##### Clean Code y Auditoria
 
-<img src="https://camo.githubusercontent.com/30c7758f9ac63488d3c2814ed2dcd9dbb7e967f3/68747470733a2f2f63646e2e776f726c64766563746f726c6f676f2e636f6d2f6c6f676f732f6865726f6b752d312e737667" alt="drawing" width="300"/>
+<img src="https://xebialabs.com/assets/files/plugins/codacy.jpg" alt="drawing" width="300"/>
 
 
 
