@@ -1,4 +1,3 @@
-#### Lenguajes y Frameworks
 ##### Dominio: 
 
 <img src="http://pluspng.com/img-png/python-logo-png-circuitpython-python-logo-master-flat-png-800.png" alt="drawing" width="500"/>
@@ -14,24 +13,16 @@
  <img src="https://www.intersysconsulting.com/wp-content/uploads/2018/07/curso-profesional-angular-6.jpg" alt="drawing" width="400"/>
 
 ##### Integracion Continua & Deploy Continuo:
- <img src="https://cdn-images-1.medium.com/max/501/1*vGoxefPo4asUVmNL1VpEig.png" alt="drawing" width="400"/>
 
-#### Arquitectura: 
->en principio la idea es tener una arquitectura de 2 aplicaciones, una backend que expondrá un API y una frontend que va a servir como backoffice para dar de alta un nuevo cliente. Los datos van a estar centralizados y la lógica de negocio va a estar en la aplicación backend por lo que el cliente Web va a ser liviano.
-La autenticación de los usuarios se va a realizar mediante el servicio o-Auth
+ <img src="https://cdn-images-1.medium.com/max/501/1*vGoxefPo4asUVmNL1VpEig.png" alt="drawing" width="200"/>
 
-#### Herramientas
-##### Versionado:
->Git hosteado en GitHub
+<img src="https://www.docker.com/sites/default/files/social/docker_twitter_share_new.png?4362984378" alt="drawing" width="200"/>
 
-##### Integracion Continua & Deploy Continuo:
-> Travis
+<img src="https://camo.githubusercontent.com/30c7758f9ac63488d3c2814ed2dcd9dbb7e967f3/68747470733a2f2f63646e2e776f726c64766563746f726c6f676f2e636f6d2f6c6f676f732f6865726f6b752d312e737667" alt="drawing" width="200"/>
 
-##### Clean Code
-> Codacy
+##### Clean Code y Auditoria
 
-##### Cloud Service
-> Heroku
+<img src="https://camo.githubusercontent.com/30c7758f9ac63488d3c2814ed2dcd9dbb7e967f3/68747470733a2f2f63646e2e776f726c64766563746f726c6f676f2e636f6d2f6c6f676f732f6865726f6b752d312e737667" alt="drawing" width="300"/>
 
-##### Empaquetamiento
-> Docker
+
+
