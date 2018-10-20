@@ -5,4 +5,4 @@
 * Elegir formato de calificacion para ThirdPartyApp: se puede elegir entre tres formatos de calificacion predefinidos.
 * Ver listado de ThirdPartyApp: Un user de Spor tiene que poder ver todas sus aplicaciones creadas.
 * Obtener Identificacion para cada ThirdPartyApp: el usuario de SPOR debe poder accder a la api_key identificatoria de sus app creadas. 
-* Crear vairas thirdPartyApp: un user de SPOR debe poder crear tantas aplicaciones para calificar como desee.
+* Crear varias thirdPartyApp: un user de SPOR debe poder crear tantas aplicaciones para calificar como desee.
