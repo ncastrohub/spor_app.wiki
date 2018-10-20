@@ -1,5 +1,5 @@
 ### Diagrama de casos de uso:
-![Tux, the Linux mascot](https://user-images.githubusercontent.com/11638658/46236826-1368b380-c357-11e8-9c53-b49df94b6e8b.png)
+![Casos de uso entrega 2](http://www.plantuml.com/plantuml/img/VP5D2W8n38NtFKMMkl0AeeXk5V_sSPhHG6s7D3FWxSqeIaV5LGbzNzvBCikAekqrk42rWYOGFbyKF0jLoYawvtPDaaCcWSaKHWiX5EXG63FiBomRus_pfXaFTVDMAIfNA9a-ljOdPOe4RKHWtwjgqrLc1WqAGeKU_xK-sXlOWli4dlufbu7EBB1ASaLzY1SOFjo6k7Db_PxOia9igKlGzrxN3-rFfLZymiAc4mAVSWawzovU2x5z34dAVLopBRWXjQMSGlUDFIqBR4RHsuNl)
 
 ### Casos de uso (Nuevos | Verde)
 * Agregar nueva aplicación:
