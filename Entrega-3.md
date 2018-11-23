@@ -5,6 +5,7 @@
 Casos de uso (Nuevos)
 ThirdPartyApp: 
 * Obtiene listado de usuarios: Una aplicación integrada tiene que poder pedir el listado de los usuarios que tiene creados.
+
 SporUser:
 * Crear campos personalizados para calificar una ThirdPartyApp: al momento de configurar la aplicación el usuario de Spor tiene que poder agregar campos de calificación personalizados además de la puntuación principal de una calificación. Estos campos tienen que poder ser de tipo numerico o de tipo texto.
 * Crear roles para calificar una ThirdPartyApp: se tiene que poder configurar en una ThirdPartyApp los roles que van a ser calificados por los usuarios.
