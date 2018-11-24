@@ -1,3 +1,10 @@
+### Resumen
+Se trabajo cerrando los flujos de AMB de aplicaciones de terceros, campos personalizados y roles. Ademas se hizo un refactor muy importante del cliente web de SPOR. Se mejoro la implementación de las rutas de Angular, se actualizo a Angular7. 
+Se comenzó a utilziar angular flexlayout, esto permitio una mejor disposicion de los elementos en la pantalla ya que el grid system de Angular Material(la biblioteca que forma parte del 90% del diseño de la aplicación) no es muy intuitivo.
+Se realizo la puesta en marcha de Swagger (mediante flasgger una herramienta que intregra Swagger a Flask). Además se dieron los primeros pasos en la documentación con Sphinx. 
+Se creo la funcionalidad del Gráfico de comparación que permite ver Calificaciones Totales vs Calificaciones Resueltas, en el periodo del ultimo mes.
+Se elimino la funcionalidad de SignUp de la aplicación, el login engloba estas dos cosas, esto permite mas simplesa para acceder para los usuarios nuevos.
+
 ### Casos de uso
 
 ![casos uso entrega 4](http://www.plantuml.com/plantuml/img/bPB1IWGn38RlynGvwi5Na5r4RwBWwZtRPcSZdQOagQ1FRsQ5LGOSz9o_N_ylP6EEwdqgGw63WmieZqU7p4h9MUem34zDzDb8uUeQBhR54VRuYZ19vWCdJ962tP7rCKZlszOk5o-wK_K8gj5YzB1tfahGAmBdENK6DbI4X1dNq2y4XSCW2sHQ2zuM7WdkH2VqK_O6o-AlDOEpy_rFPvL2DiEwTLGM-mBDCl-79PpQJ20rgL7k8wJ-1embZ8e14aWdqBTPr7Dnd6k-sNAYP9sYZFswwmtL7AVn2G00)
