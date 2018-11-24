@@ -1,4 +1,4 @@
-### Caso de uso arquitectura:
+### Arquitectura:
 
 ![diagrama de clases](https://user-images.githubusercontent.com/11638658/48963665-6be2b880-ef76-11e8-9c26-d168ac173f9b.png
 )
