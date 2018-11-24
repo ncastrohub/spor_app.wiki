@@ -21,3 +21,4 @@ SporUser:
 * Ver gráfico con calificaciones totales vs calificaciones resueltas para cada ThirdPartyApp: un usuario de Spor tiene que poder ver un gráfico donde pueda comparar las calificaciones totales y las que fueron resueltas, esto en el periodo de tiempo del ultimo mes.
 * Alta baja modificación Campos Personalizados: un usuario de Spor tiene que poder crear, modificar y eliminar campos personalizados de calificación para cada app.
 * Alta baja modificación Roles: un usuario de Spor tiene que poder crear, modificar, eliminar los roles de las aplicaciones.
+* Alta baja modificación ThirdPartyApp: un usuario de Spor tiene que poder crear, modificar, eliminar las applicaciones de terceros.
