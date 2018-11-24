@@ -19,4 +19,4 @@ Además permitir a los usuarios obtener métricas sobre su paso por las distinta
 
 #### Competencia:
 
->Por lo menos en una primera búsqueda no encontramos productos similares.
+>Existen productos de "etiqueta blanca" (white label) de tipo e-comerce, pero no que solo se encarguen de la calificación de los usuarios.
