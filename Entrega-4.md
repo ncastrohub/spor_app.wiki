@@ -8,8 +8,9 @@
 
 
 Casos de uso (Nuevos)
+
 UserOfApp:
-* Califica un campos personalizado de calificación: un usuario de una aplicación de terceros tiene que poder calificar un campo personalizado de calificación configurado previamente.
+* Califica un campo personalizado de calificación: un usuario de una aplicación de terceros tiene que poder calificar un campo personalizado de calificación configurado previamente.
 
 ThirdPartyApp: 
 * Obtiene promedio para cada rol: Una aplicación integrada tiene que poder pedir el promedio de calificación paa un usuario y al mismo tiempo este resultado tiene que ser para cada rol configurado en la aplicación. 
