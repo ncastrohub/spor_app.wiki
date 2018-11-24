@@ -2,6 +2,11 @@
 
 ![casos uso entrega 4](http://www.plantuml.com/plantuml/img/bPB1IWGn38RlynGvwi5Na5r4RwBWwZtRPcSZdQOagQ1FRsQ5LGOSz9o_N_ylP6EEwdqgGw63WmieZqU7p4h9MUem34zDzDb8uUeQBhR54VRuYZ19vWCdJ962tP7rCKZlszOk5o-wK_K8gj5YzB1tfahGAmBdENK6DbI4X1dNq2y4XSCW2sHQ2zuM7WdkH2VqK_O6o-AlDOEpy_rFPvL2DiEwTLGM-mBDCl-79PpQJ20rgL7k8wJ-1embZ8e14aWdqBTPr7Dnd6k-sNAYP9sYZFswwmtL7AVn2G00)
 
+![casos uso entrega 4](http://www.plantuml.com/plantuml/img/ZP91JWCn34NtEOMNTD4heA8vG2i41mY9fxMKYIF76G6dnsaHwan5rKKMbjzt_dUog-f5svHSmb516OIE9uL8Wa69itFkxKHoCEhhfHJOFiFJ8EYXPSWDPuRtYh8VhRVvXmm-qKZ11ni7c5KG8jUxkls74cQ4HEOlCaI4LfiNuleOBPpmGNJmKp4x1QLoDglVlhkpnhNlkyEAy8IHU2s2ugN7ZxxxkLIsjglWplqLbtrnvh0QqhClH4l9AzQ6QUxGQjK5SpH_Ycl9y4lrkUVqo_0tCO8TGsUVMEpH9nGA36TEyLDvutPsbNsY7m00
+)
+
+
+
 Casos de uso (Nuevos)
 UserOfApp:
 * Califica un campos personalizado de calificación: un usuario de una aplicación de terceros tiene que poder calificar un campo personalizado de calificación configurado previamente.
