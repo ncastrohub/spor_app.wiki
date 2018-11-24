@@ -1,5 +1,4 @@
-1)
-Una aplicación que va a proveer una relación comercial entre 2 usuarios, necesita generar un sistema de confianza entre usuarios. Para esto necesita que los usuarios califiquen a otros por sus actividades entre sí. Spor permite dar de alta una aplicación como cliente. Esta va a tener un Api-Key que le va a permitir hacer uso de todas las funcionalidades. 
+* Una aplicación que va a proveer una relación comercial entre 2 usuarios, necesita generar un sistema de confianza entre usuarios. Para esto necesita que los usuarios califiquen a otros por sus actividades entre sí. Spor permite dar de alta una aplicación como cliente. Esta va a tener un Api-Key que le va a permitir hacer uso de todas las funcionalidades. 
 
 Una aplicación cliente va a poder crear un nuevo usuario en Spor el cual también va a estar identificado por un User-Key, puede crear tantos usuarios como quiera.
 Este usuarios puede ser calificado por otros usuarios(cuando la aplicación cliente lo necesite). La forma de calificar entre usuarios será configurada desde un backoffice de Spor para ese cliente específico.
