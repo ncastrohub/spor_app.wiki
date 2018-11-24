@@ -1,7 +1,8 @@
-Caso de uso arquitectura:
-https://user-images.githubusercontent.com/11638658/48963665-6be2b880-ef76-11e8-9c26-d168ac173f9b.png
+### Caso de uso arquitectura:
+
 ![diagrama de clases](https://user-images.githubusercontent.com/11638658/48963665-6be2b880-ef76-11e8-9c26-d168ac173f9b.png
 )
-Diagrama de Clases:
+
+### Diagrama de Clases:
 
 ![diagrama de clases](http://www.plantuml.com/plantuml/img/bLFBJiCm4BpxAwoSseWUk4O8bIC8YGeAryYDDwbL9xQyJb24-7VMJlgAWWItUFOnixERDNhXV5jhLcY1oBTxvUI6eFx1Mlx5c6rtMXNyiV5GWUDA7f4txrHJSQY5qXDCM9KVe9-WZQXX0ad0mYdhbMac4LMSeISq3IzQzAREdV2Gbmgqn9Cs8MK-XcDaCVQ8ZppGBZEEe4jcdUge0IySX3u8zE63r4KgN8KtF4qFdyBXyjYweh1KXSzBHzqlIN11JKE8iMyschTnfbGQoBQn_5cXlxkoz9xCiJWPjaLmC-xib9aWblXQ1up5R6o7Ak8V1Nm8tOhWvhQtSB6zVsqWscqYXEVPtadZIpaSnTm5i0iPhsGkaHzlfYDLSDBY08tkO74L9IyxSxwjkEMvbOO9RlXiQU0Fn3ofHTCdF5sjU7ARJ2uw6_oVIpnFcCMDv5WO1_9lkNul_510BbnJ6ggvNamMbSTtxWcO5Fn6GXVFZYSMuZ5lq3Kxv1eQIN_s3m00)
