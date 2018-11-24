@@ -1,3 +1,10 @@
+### Resumen de la entrega
+
+Se trabajo sobre conectar el frontend con el backend mediante la funcionalidad básica de autenticarse en la aplicación y generar al momento de autenticarse una api-key única.
+Además se creo una aplicacion estatica de test, para poder utilizar en la demo.
+En el aspecto de infraestructura se dockerizaron tanto la aplicacion backend como las dos aplicaciones de front.
+Se integro con Travis el backend y se puso en funcionamiento el deploy continuo. 
+
 ### Diagrama de casos de uso:
 ![Casos de Uso entrega 1](http://www.plantuml.com/plantuml/img/TT0z3i8m30NWFQVmI0QkW5enCO4G7C0aRcl999NZ8d5x0WA9lmvU_BxdmKqnL9lEueGw0ykWt0y6aPM2SKxE7GRMNKNNTXnXkOB59lLA1HKG1A4TXGE6IlqVkrQgy5X8xr5yPPN-xDxyb1022dVFon3gPDFykEHdkjkJKIBzQ5APqtigMIvVtBk6Kgplk040)
 
