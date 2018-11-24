@@ -1,6 +1,6 @@
 ### Arquitectura:
 
-![diagrama de clases](https://user-images.githubusercontent.com/11638658/48963665-6be2b880-ef76-11e8-9c26-d168ac173f9b.png
+![diagrama de clases](https://user-images.githubusercontent.com/11638658/48964361-4ceb2300-ef84-11e8-86a1-e8136ed4e97f.png
 )
 
 ### Diagrama de Clases:
