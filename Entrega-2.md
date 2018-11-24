@@ -1,3 +1,11 @@
+### Resumen de la entrega
+
+Se separo al perfil loggeado en la aplicación de la creación de las aplicaciones.
+Se le  dio la posibilidad a los usuarios que crean calificaciones de elegir de que forma se van a resolver las calificaciones creadas.
+Ademas se pusieron en integración continua las dos aplicaciones de frontend.
+Se refactorizo el codigo del backend, muchos test no estaban correctamente implementados, por ejemplo, consumían la base de datos. Se refactorizaron con datos mockeados.
+En la parte del dominio se cambiaron los nombres de algunas clases y metodos para que sean mas claros.
+
 ### Diagrama de casos de uso:
 ![Casos de uso entrega 2](http://www.plantuml.com/plantuml/img/VP5D2W8n38NtFKMMkl0AeeXk5V_sSPhHG6s7D3FWxSqeIaV5LGbzNzvBCikAekqrk42rWYOGFbyKF0jLoYawvtPDaaCcWSaKHWiX5EXG63FiBomRus_pfXaFTVDMAIfNA9a-ljOdPOe4RKHWtwjgqrLc1WqAGeKU_xK-sXlOWli4dlufbu7EBB1ASaLzY1SOFjo6k7Db_PxOia9igKlGzrxN3-rFfLZymiAc4mAVSWawzovU2x5z34dAVLopBRWXjQMSGlUDFIqBR4RHsuNl)
 
