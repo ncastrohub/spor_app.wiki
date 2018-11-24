@@ -1,4 +1,5 @@
-### Arquitectura:
+### Armado:
+* Un usuario necesita que los usuarios de su aplicación se califiquen entre sí, para esto, ingresa a SPOR, crea una aplicación, la cual se guarda en la base de datos con una 'api-key' unica, con la cual este usuario va a poder acceder a la API de SPOR para manejar todo lo relacionado a las calificaciones.
 
 ![diagrama de clases](https://user-images.githubusercontent.com/11638658/48964361-4ceb2300-ef84-11e8-86a1-e8136ed4e97f.png
 )
