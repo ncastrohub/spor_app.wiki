@@ -1,6 +1,6 @@
 ### Resumen de la entrega
 
-Se trabajo sobre conectar el frontend con el backend mediante la funcionalidad básica de autenticarse en la aplicación y generar al momento de autenticarse una api-key única.
+Se trabajo sobre conectar el frontend con el backend mediante la funcionalidad básica de autenticarse en la aplicación y generar al momento de autenticarse una api-key única. Ademas, que se pueda crear y resolver calificaciones pendientes desde una api de terceros con el api-key creada.
 Además se creo una aplicacion estatica de test, para poder utilizar en la demo.
 En el aspecto de infraestructura se dockerizaron tanto la aplicacion backend como las dos aplicaciones de front.
 Se integro con Travis el backend y se puso en funcionamiento el deploy continuo. 
