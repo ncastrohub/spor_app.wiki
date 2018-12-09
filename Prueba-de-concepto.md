@@ -1,8 +1,16 @@
 Para la prueba de concepto se decidio encarar lo siguiente:
 
-Objetivos
+### Objetivos
 
-Tecnología:
+#### Funcionalidad: 
+* Poder generar un api_key identificatoria y con esto permitir crear usuarios y calificaciones y a su vez, poder resolver las mismas.
+* Interacción entre una aplicación web y un servidor mediante Http.
+
+#### Casos de uso:
+
+![poc user cases](http://www.plantuml.com/plantuml/img/ZP112eGm34NtEKMMuy8xU8SvW6JQgC7QbZGACdZtwJ3WGX1c5vB__l-aAqPgwn8Wy61e2LN6oT2BiZD94SeiCPFIWfdSJ2C_RG-CtpF5CJ30EU8R42ddtlF68MLMR5jyE6NIkXUSUM_WW2jYawZlQuZjVSLFo1WT1Hd4aQjLcXjfUXd7clMFzjTbBIkff7AdKYufRDLoZNInFQ3ZwEl3FW00)
+
+#### Tecnología:
 
 * Tener una api rest mínima, probando:
     * manejo de python flask rest framework.
