@@ -17,3 +17,7 @@ Se integro con Travis el backend y se puso en funcionamiento el deploy continuo.
 * Crear calificacion con otro user: un usuario de la ThirdPartyApp puede iniciar una calificacion con otro usuario.
 * Obtener calificaciones: un usuario de la ThirdPartyApp puede resolver una calificacion pendiente.
 * Resolver calificaciones entre dos usuarios: un cliente tiene que poder darle un valor a una calificacion pendiente entre dos usuarios.
+
+### Diagrama de Clases
+
+![diagrama de clases](http://www.plantuml.com/plantuml/img/ZPF1YeCm48RlynJ1axMsiDSUbkvbeTSjUvOGXnAgKIRHfPI--uvPOsD5M45mz9zl_fcCH-iakQwkG5NIMl7HjfLMqkd6Y3l0oJYy80bTmjcHDXU1jTHL26IhYolUGcXaZG0xeGYbmy8YFxX1a6QIBZONMNRzaMGt00_WQr7oZDHhXLnvA-xip6dr66cZIh4gBRLoN7jAArf9ihQRGynQ8hujqcT3h4aZsW3AnTX1nvB2jyYmftx9-k9xbU81XMgCxMgabzSjDRqkaRZ008dHXBQf-Zzsc3nnS2fp4U9ULXs6tCSqnATN7jxig9wQ8IKwKq-2AD4t7rmlFWJV0DlHP_hggMzuJtp1U8sIjqHakvr8QcbkIUpqC4pDmk3BgrP4Sr__Kazc9tNa83PtYFTevZliudx_Fbkh5KcqB2iAVs97D2N_RRy0)
