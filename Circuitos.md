@@ -1,6 +1,6 @@
-##### Usuario que quiere integrarse con SPOR:
+#### Usuario que quiere integrarse con SPOR:
 
-Desde la WEB-APP:
+##### Desde la WEB-APP:
 * Se registra en SPOR mediante Auth-0 con su email.
 * Crea una aplicación y recibe una api-key identificatoria:
     * puede editar y eliminar la aplicación.
@@ -11,7 +11,7 @@ Desde la WEB-APP:
         * puede editar y eliminar los roles.
     * puede ver un gráfico con las calificaciones del ultimo mes.
 
-Desde la API:
+##### Desde la API:
 * Se puede conectar con las API pública, identificándose con la api-key recibida:
     * puede crear y listar Usuarios.
     * puede crear y listar Calificaciones.
